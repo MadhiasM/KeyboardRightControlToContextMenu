@@ -1,0 +1,8 @@
+# Rule for laptop keyboard  (PS/2)
+evdev:atkbd:dmi:bvn*:bvr*:bd*:svn*:pn*:pvr*
+ KEYBOARD_KEY_9d=compose
+
+# Rule for all USB/Bletooth keyboards
+evdev:input:b*v*p*e*
+ KEYBOARD_KEY_700e4=composeevdev:input:b*v*p*e*
+ KEYBOARD_KEY_700e4=compose
